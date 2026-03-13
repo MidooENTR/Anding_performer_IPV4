@@ -1,5 +1,3 @@
-# " I have created this readme using the AI :) "
-
 # IPv4 Network Address Calculator
 This project is a Python program that calculates the network address using the Logical AND operation between a host IP address and a subnet mask.
 
